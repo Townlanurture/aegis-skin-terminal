@@ -1,6 +1,6 @@
 [package]
 name = "aegis-skin-terminal"
-version = "1.12"
+version = "1.13"
 description = "Aegis CS2 cross-market terminal"
 authors = ["Townlanurture"]
 edition = "2021"

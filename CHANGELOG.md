@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.13 — 31 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Skin feed normalizes float ranges
+- Compare view keeps pinned items
+
 ## 1.12
 
 - Fee-adjusted spread scanner across venues
